@@ -1,10 +1,16 @@
-[🇸🇰 Slovenčina](README.md) | [🇬🇧 English](README_EN.md)
-
 # 🏓 iBasterisk Retro TENIS
+
+[![Slovenčina](images/sk.png)](README.md) | [![English](images/en.png)](README_EN.md)
 
 Retro arkádová webová hra inšpirovaná klasickým PONGom.
 
 🌐 https://tenis.ibasterisk.eu
+
+**[HTTP · 3087](http://127.0.0.1:3087)** · [`index.html`](index.html) · [`docker-compose.yml`](docker-compose.yml)
+
+Pred prvou hrou vyber režim a skontroluj ovládanie hráčov. Adresu a port môžeš zmeniť v [príklade konfigurácie](.env.example) skopírovanom do `.env`.
+
+![🏓 iBasterisk Retro TENIS](images/preview.jpg)
 
 ## 📥 Stiahnutie a inštalácia
 

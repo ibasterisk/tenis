@@ -1,10 +1,16 @@
-[🇸🇰 Slovenčina](README.md) | [🇬🇧 English](README_EN.md)
-
 # 🏓 iBasterisk Retro TENNIS
+
+[![Slovenčina](images/sk.png)](README.md) | [![English](images/en.png)](README_EN.md)
 
 A retro arcade browser game inspired by classic PONG.
 
 🌐 https://tenis.ibasterisk.eu
+
+**[HTTP · 3087](http://127.0.0.1:3087)** · [`index.html`](index.html) · [`docker-compose.yml`](docker-compose.yml)
+
+Choose a game mode and check the controls before serving. Copy the [configuration example](.env.example) to `.env` to change the bind address or port.
+
+![🏓 iBasterisk Retro TENNIS](images/preview.jpg)
 
 ## 📥 Download and installation
 
