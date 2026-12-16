@@ -8,7 +8,7 @@ Retro arkádová webová hra inšpirovaná klasickým PONGom.
 
 **[HTTP · 3087](http://127.0.0.1:3087)** · [`index.html`](index.html) · [`docker-compose.yml`](docker-compose.yml)
 
-Pred prvou hrou vyber režim a skontroluj ovládanie hráčov. Adresu a port môžeš zmeniť v [príklade konfigurácie](.env.example) skopírovanom do `.env`.
+Pred prvou hrou vyberte režim a skontrolujte ovládanie hráčov. Adresu a port môžete zmeniť v [príklade konfigurácie](.env.example) skopírovanom do `.env`.
 
 ![🏓 iBasterisk Retro TENIS](images/preview.jpg)
 
@@ -23,16 +23,16 @@ cd tenis
 
 ### Možnosť 2 – Download ZIP
 
-1. Otvor [GitHub repozitár](https://github.com/ibasterisk/tenis).
-2. Klikni na zelené tlačidlo **Code**.
-3. Vyber **Download ZIP**.
-4. Rozbaľ stiahnutý archív.
+1. Otvorte [GitHub repozitár](https://github.com/ibasterisk/tenis).
+2. Kliknite na zelené tlačidlo **Code**.
+3. Vyberte **Download ZIP**.
+4. Rozbaľte stiahnutý archív.
 
 ### Spustenie aplikácie
 
-Pre nastavenie IP adresy a portu použi lokálny súbor `.env` podľa `.env.example`.
+Pre nastavenie IP adresy a portu použite lokálny súbor `.env` podľa `.env.example`.
 
-Potom spusti:
+Potom spustite:
 
 ```bash
 docker compose up -d --build
@@ -44,16 +44,16 @@ Aplikácia bude dostupná na porte `3087`, na IP adrese nastavenej v Docker Comp
 
 ### Univerzálna Docker konfigurácia
 
-Pred spustením vytvor lokálnu konfiguráciu:
+Pred spustením vytvorte lokálnu konfiguráciu:
 
-1. Skopíruj `.env.example` do `.env`.
-2. V `.env` nastav `TENIS_BIND_IP` a `TENIS_PORT`.
-3. Spusti `docker compose up -d --build`.
+1. Skopírujte `.env.example` do `.env`.
+2. V `.env` nastavte `TENIS_BIND_IP` a `TENIS_PORT`.
+3. Spustite `docker compose up -d --build`.
 
 Predvolené nastavenie používa `127.0.0.1:3087`.
-Pre prístup z iných zariadení nastav LAN IP servera.
+Pre prístup z iných zariadení nastavte LAN IP servera.
 
-Pri aktualizácii použi `git pull` a následne
+Pri aktualizácii použite `git pull` a následne
 `docker compose up -d --build`.
 
 ## Funkcie
